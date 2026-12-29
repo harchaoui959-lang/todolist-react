@@ -1,0 +1,291 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0efff;
+  color: #171936;
+}
+
+.app {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 35px 20px;
+}
+
+.todo-container {
+  width: 100%;
+  max-width: 1050px;
+  background: white;
+  border-radius: 22px;
+  overflow: hidden;
+  box-shadow: 0 10px 35px rgba(75, 50, 200, 0.12);
+}
+
+/* Header */
+
+.header {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+  padding: 35px;
+  background: #f6f4ff;
+  border-bottom: 1px solid #e8e5ff;
+}
+
+.header-icon {
+  width: 75px;
+  height: 75px;
+  background: #5429e9;
+  color: white;
+  border-radius: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 55px;
+  font-weight: bold;
+}
+
+.header h1 {
+  font-size: 38px;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #626582;
+  font-size: 16px;
+}
+
+/* Content */
+
+.content {
+  padding: 30px;
+}
+
+/* Form */
+
+.task-form {
+  display: flex;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.task-form input {
+  flex: 1;
+  padding: 17px;
+  border: 2px solid #e2e1f1;
+  border-radius: 12px;
+  outline: none;
+  font-size: 16px;
+}
+
+.task-form input:focus {
+  border-color: #5429e9;
+}
+
+.add-btn {
+  background: #5429e9;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 0 25px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.add-btn:hover {
+  background: #4020c2;
+}
+
+/* Filters */
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 22px;
+  flex-wrap: wrap;
+}
+
+.filters button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 12px;
+  background: #f2f0fc;
+  color: #343454;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.filters button.active {
+  background: #5429e9;
+  color: white;
+}
+
+/* Task List */
+
+.task-list {
+  border: 1px solid #e7e5f4;
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.task-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 18px;
+  border-bottom: 1px solid #e7e5f4;
+}
+
+.task-item:last-child {
+  border-bottom: none;
+}
+
+.task-item > input {
+  width: 20px;
+  height: 20px;
+  accent-color: #5429e9;
+  cursor: pointer;
+}
+
+.task-item > span {
+  flex: 1;
+  font-size: 17px;
+}
+
+.task-done {
+  text-decoration: line-through;
+  color: #77788d;
+}
+
+.task-actions {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.status {
+  padding: 9px 12px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.status.completed {
+  background: #e2faeb;
+  color: #13a34a;
+}
+
+.status.pending {
+  background: #e8f1ff;
+  color: #2761e8;
+}
+
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 9px 12px;
+  border-radius: 9px;
+  font-size: 19px;
+  cursor: pointer;
+}
+
+.edit-btn {
+  background: #eeeaff;
+  color: #5429e9;
+}
+
+.delete-btn {
+  background: #ffe9ed;
+  color: #e52e4c;
+}
+
+.empty-message {
+  text-align: center;
+  padding: 30px;
+  color: #77788d;
+}
+
+/* Footer */
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 25px;
+  gap: 15px;
+}
+
+.footer p {
+  color: #626582;
+  font-size: 15px;
+}
+
+.clear-btn {
+  background: white;
+  color: #e52e4c;
+  border: 1px solid #e52e4c;
+  padding: 12px 17px;
+  border-radius: 10px;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  background: #fff0f2;
+}
+
+/* Responsive */
+
+@media (max-width: 650px) {
+  .header {
+    padding: 25px 18px;
+    gap: 15px;
+  }
+
+  .header h1 {
+    font-size: 27px;
+  }
+
+  .header p {
+    font-size: 13px;
+  }
+
+  .header-icon {
+    width: 55px;
+    height: 55px;
+    font-size: 38px;
+  }
+
+  .content {
+    padding: 18px;
+  }
+
+  .task-form {
+    flex-direction: column;
+  }
+
+  .add-btn {
+    padding: 14px;
+  }
+
+  .task-item {
+    flex-wrap: wrap;
+  }
+
+  .task-actions {
+    width: 100%;
+    justify-content: flex-end;
+  }
+
+  .footer {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
